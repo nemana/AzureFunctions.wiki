@@ -8,7 +8,7 @@ We will be creating a simple sample which takes Name and description of product 
 
 # Architectural diagram
 
-![N|Solid](image/ArchitecturalDiagram.png)
+![N|Solid](https://github.com/nemana/AzureFunctions/tree/master/image/ArchitecturalDiagram.png)
 
 
 # Tools & Tecnology 
@@ -22,8 +22,7 @@ We will be creating a simple sample which takes Name and description of product 
 
 # Lets begin with building the application.
 
-- [Creating Rest endpoint to save data in Queue](Docs/HttpTrigger.md)
-- [Creating Event Processor to save queue message to Product Details](Docs/EventProcessor.md)
-- [Dependency Injection in Azure Functions](Docs/DependencyInjection.md)
-
+- [Creating Rest endpoint to save data in Queue](https://github.com/nemana/AzureFunctions/tree/master/Docs/HttpTrigger.md)
+- [Creating Event Processor to save queue message to Product Details](https://github.com/nemana/AzureFunctions/tree/master/Docs/EventProcessor.md)
+- [Dependency Injection in Azure Functions](https://github.com/nemana/AzureFunctions/tree/master/Docs/DependencyInjection.md)
 
